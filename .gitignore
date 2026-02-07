@@ -1,0 +1,50 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and Security Data
+*.log
+*.out
+*.err
+/var/log/*
+auth.log
+secure
+messages
+
+# Splunk Files
+splunk/
+splunkforwarder*/
+opt/splunk*
+/opt/splunk*
+splunkd.log
+fishbucket
+dispatch/
+
+# Virtual Machine Files
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.iso
+*.ova
+
+# Credentials and Secrets
+*.env
+.env
+secrets.*
+credentials.*
+*.key
+*.pem
+*.crt
+
+# Temporary and Cache Files
+tmp/
+temp/
+.cache/
+*.tmp
+
+# Editor / IDE Settings
+.vscode/
+.idea/
+*.swp
